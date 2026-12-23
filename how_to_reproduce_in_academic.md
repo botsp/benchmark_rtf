@@ -1,8 +1,8 @@
 
+Assume that use SAS Studio Academic as the production environment.
 
 
-
---Step1: Download the Repo into SAS Studio Academic(zip format)
+--Option1: Download the Repo into SAS Studio Academic(zip format, It requires that your SAS session can support Unzip command)
 ````
 %let homedir=/home/keyao_smu0;
 %let target=&homedir./benchmark;
@@ -16,7 +16,10 @@ run;
 filename repo clear;
 ````
 
---Step2: Unzip the Repo
+--Option2: Download files into SAS Studio Academic(one by one)
+
+
+
 
 
 
