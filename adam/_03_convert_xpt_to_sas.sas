@@ -1,8 +1,8 @@
 
 /* Please setup local folder environment */
 
-%let xptdir=/home/keyao_smu0/ADaM;
-%let sasdir=/home/keyao_smu0/ADaM;
+%let xptdir=/home/keyao_smu0/benchmark_rtf/adam;
+%let sasdir=/home/keyao_smu0/benchmark_rtf/adam;
 
 options mautosource dlcreatedir;
 libname adam "&sasdir";
