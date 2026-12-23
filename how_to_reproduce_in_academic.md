@@ -16,7 +16,7 @@ run;
 filename repo clear;
 ````
 
---Option2: Download files into SAS Studio Academic(one by one)
+--Option2: Download the Repo and manually upload
 
 
 
