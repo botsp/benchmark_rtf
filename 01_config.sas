@@ -5,12 +5,11 @@
 **************************************************************************/
 
 /* Existing absolute directories on the SAS host, without quotes or trailing separators. */
-%let CodeDir   = ;
-%let AdamDir   = ;
-%let OutputDir = ;
+%let CodeDir   = %sysget(HOME)/benchmark_rtf;
+%let AdamDir   = %sysget(HOME)/benchmark_rtf/adam;
+%let OutputDir = %sysget(HOME)/results;
 
-/* ALL, one report ID or a space-separated list such as T001 T121 L033. */
-%let Only = ALL;
+%let Only = T001 T076 T121 L033;
 
 %macro launch_dummy183;
     %global D183Sep;
