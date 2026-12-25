@@ -1,0 +1,184 @@
+ID | TYPE | STATUS | OUTPUT STEM | DETAIL
+T001  | TABLE  | GENERATED  | T001-Demographics  | RTF generated - physical layout and statistical QC still required
+T002  | TABLE  | GENERATED  | T002-Randomized-Demographics  | RTF generated - physical layout and statistical QC still required
+T003  | TABLE  | GENERATED  | T003-Baseline-Anthropometry  | RTF generated - physical layout and statistical QC still required
+T005  | TABLE  | GENERATED  | T005-Screen-Failure-Demographics  | RTF generated - physical layout and statistical QC still required
+T006  | TABLE  | GENERATED  | T006-Screen-Failures-by-Site  | RTF generated - physical layout and statistical QC still required
+T007  | TABLE  | GENERATED  | T007-Screening-Pathway  | RTF generated - physical layout and statistical QC still required
+T008  | TABLE  | GENERATED  | T008-Assignment-Matrix  | RTF generated - physical layout and statistical QC still required
+T009  | TABLE  | GENERATED  | T009-Randomization-by-Site  | RTF generated - physical layout and statistical QC still required
+T010  | TABLE  | GENERATED  | T010-Treatment-by-Site  | RTF generated - physical layout and statistical QC still required
+T011  | TABLE  | GENERATED  | T011-Population-Membership  | RTF generated - physical layout and statistical QC still required
+T012  | TABLE  | GENERATED  | T012-Follow-Up-Coverage  | RTF generated - physical layout and statistical QC still required
+T013  | TABLE  | GENERATED  | T013-Non-Safety-Assignment  | RTF generated - physical layout and statistical QC still required
+T014  | TABLE  | GENERATED  | T014-Missing-Treatment-Data  | RTF generated - physical layout and statistical QC still required
+T015  | TABLE  | GENERATED  | T015-Safety-Disposition  | RTF generated - physical layout and statistical QC still required
+T016  | TABLE  | GENERATED  | T016-Randomized-Disposition  | RTF generated - physical layout and statistical QC still required
+T017  | TABLE  | GENERATED  | T017-Treatment-Concordance  | RTF generated - physical layout and statistical QC still required
+T019  | TABLE  | GENERATED  | T019-Study-Information  | RTF generated - physical layout and statistical QC still required
+T076  | TABLE  | GENERATED  | T076-TEAE-SOC-PT  | RTF generated - physical layout and statistical QC still required
+T094  | TABLE  | GENERATED  | T094-TEAE-Overview  | RTF generated - physical layout and statistical QC still required
+L011  | LISTING  | GENERATED  | L011-Adverse-Events  | All 1191 selected records listed - no row cap or sampling
+L016  | LISTING  | GENERATED  | L016-Deaths  | All 3 selected records listed - no row cap or sampling
+L027  | LISTING  | GENERATED  | L027-Outside-Safety  | All 52 selected records listed - no row cap or sampling
+L028  | LISTING  | GENERATED  | L028-Key-Dates  | All 306 selected records listed - no row cap or sampling
+L033  | LISTING  | GENERATED  | L033-Demographics  | All 306 selected records listed - no row cap or sampling
+L035  | LISTING  | GENERATED  | L035-Assignment-Differences  | All 12 selected records listed - no row cap or sampling
+L037  | LISTING  | GENERATED  | L037-Study-Disposition  | All 254 selected records listed - no row cap or sampling
+L038  | LISTING  | GENERATED  | L038-Discontinued-Follow-Up  | All 144 selected records listed - no row cap or sampling
+L045  | LISTING  | GENERATED  | L045-Screening-Pathway  | All 306 selected records listed - no row cap or sampling
+L052  | LISTING  | GENERATED  | L052-Randomization  | All 254 selected records listed - no row cap or sampling
+L053  | LISTING  | GENERATED  | L053-Treatment-Initiation  | All 254 selected records listed - no row cap or sampling
+L054  | LISTING  | GENERATED  | L054-Screen-Failures  | All 52 selected records listed - no row cap or sampling
+T018  | TABLE  | GENERATED  | T018-Dose-Adjustment-Flags  | RTF generated - physical layout and statistical QC still required
+T020  | TABLE  | GENERATED  | T020-Overall-Exposure  | RTF generated - physical layout and statistical QC still required
+T021  | TABLE  | GENERATED  | T021-Period-Exposure  | RTF generated - physical layout and statistical QC still required
+T022  | TABLE  | GENERATED  | T022-Medical-History  | RTF generated - physical layout and statistical QC still required
+T023  | TABLE  | GENERATED  | T023-History-by-Sex  | RTF generated - physical layout and statistical QC still required
+T024  | TABLE  | GENERATED  | T024-History-Start  | RTF generated - physical layout and statistical QC still required
+T025  | TABLE  | GENERATED  | T025-History-End  | RTF generated - physical layout and statistical QC still required
+T026  | TABLE  | GENERATED  | T026-Prior-Medications  | RTF generated - physical layout and statistical QC still required
+T027  | TABLE  | GENERATED  | T027-Prior-Medication-Burden  | RTF generated - physical layout and statistical QC still required
+T028  | TABLE  | GENERATED  | T028-On-Treatment-Medications  | RTF generated - physical layout and statistical QC still required
+T029  | TABLE  | GENERATED  | T029-Common-Medications  | RTF generated - physical layout and statistical QC still required
+T030  | TABLE  | GENERATED  | T030-All-Medication-Routes  | RTF generated - physical layout and statistical QC still required
+T031  | TABLE  | GENERATED  | T031-Prior-Medication-Routes  | RTF generated - physical layout and statistical QC still required
+T032  | TABLE  | GENERATED  | T032-Follow-Up-Medications  | RTF generated - physical layout and statistical QC still required
+T033  | TABLE  | GENERATED  | T033-On-Treatment-Routes  | RTF generated - physical layout and statistical QC still required
+T036  | TABLE  | GENERATED  | T036-Event-Duration  | RTF generated - physical layout and statistical QC still required
+T037  | TABLE  | GENERATED  | T037-Event-Duration  | RTF generated - physical layout and statistical QC still required
+T038  | TABLE  | GENERATED  | T038-Event-Duration  | RTF generated - physical layout and statistical QC still required
+T039  | TABLE  | GENERATED  | T039-Longest-Duration  | RTF generated - physical layout and statistical QC still required
+T040  | TABLE  | GENERATED  | T040-Event-Duration  | RTF generated - physical layout and statistical QC still required
+T041  | TABLE  | GENERATED  | T041-First-TEAE  | RTF generated - physical layout and statistical QC still required
+T042  | TABLE  | GENERATED  | T042-First-Severe  | RTF generated - physical layout and statistical QC still required
+T043  | TABLE  | GENERATED  | T043-First-Onset  | RTF generated - physical layout and statistical QC still required
+T044  | TABLE  | GENERATED  | T044-First-Onset  | RTF generated - physical layout and statistical QC still required
+T045  | TABLE  | GENERATED  | T045-First-Onset  | RTF generated - physical layout and statistical QC still required
+T046  | TABLE  | GENERATED  | T046-Relationship  | RTF generated - physical layout and statistical QC still required
+T047  | TABLE  | GENERATED  | T047-Relationship  | RTF generated - physical layout and statistical QC still required
+T048  | TABLE  | GENERATED  | T048-Relationship  | RTF generated - physical layout and statistical QC still required
+T049  | TABLE  | GENERATED  | T049-Relationship  | RTF generated - physical layout and statistical QC still required
+T050  | TABLE  | GENERATED  | T050-Relationship  | RTF generated - physical layout and statistical QC still required
+T051  | TABLE  | GENERATED  | T051-Relationship  | RTF generated - physical layout and statistical QC still required
+T052  | TABLE  | GENERATED  | T052-Severity  | RTF generated - physical layout and statistical QC still required
+T053  | TABLE  | GENERATED  | T053-Severity  | RTF generated - physical layout and statistical QC still required
+T054  | TABLE  | GENERATED  | T054-Severity  | RTF generated - physical layout and statistical QC still required
+T055  | TABLE  | GENERATED  | T055-Severity  | RTF generated - physical layout and statistical QC still required
+T056  | TABLE  | GENERATED  | T056-Severity  | RTF generated - physical layout and statistical QC still required
+T057  | TABLE  | GENERATED  | T057-Severity  | RTF generated - physical layout and statistical QC still required
+T058  | TABLE  | GENERATED  | T058-Severity  | RTF generated - physical layout and statistical QC still required
+T059  | TABLE  | GENERATED  | T059-Severity  | RTF generated - physical layout and statistical QC still required
+T060  | TABLE  | GENERATED  | T060-Severity  | RTF generated - physical layout and statistical QC still required
+T061  | TABLE  | GENERATED  | T061-Severity  | RTF generated - physical layout and statistical QC still required
+T062  | TABLE  | GENERATED  | T062-Severity  | RTF generated - physical layout and statistical QC still required
+T063  | TABLE  | GENERATED  | T063-Severity  | RTF generated - physical layout and statistical QC still required
+T067  | TABLE  | GENERATED  | T067-Severity  | RTF generated - physical layout and statistical QC still required
+T068  | TABLE  | GENERATED  | T068-Severity  | RTF generated - physical layout and statistical QC still required
+T077  | TABLE  | GENERATED  | T077-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T078  | TABLE  | GENERATED  | T078-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T079  | TABLE  | GENERATED  | T079-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T080  | TABLE  | GENERATED  | T080-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T081  | TABLE  | GENERATED  | T081-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T082  | TABLE  | GENERATED  | T082-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T083  | TABLE  | GENERATED  | T083-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T084  | TABLE  | GENERATED  | T084-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T085  | TABLE  | GENERATED  | T085-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T086  | TABLE  | GENERATED  | T086-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T087  | TABLE  | GENERATED  | T087-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T088  | TABLE  | GENERATED  | T088-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T089  | TABLE  | GENERATED  | T089-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T090  | TABLE  | GENERATED  | T090-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T091  | TABLE  | GENERATED  | T091-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T092  | TABLE  | GENERATED  | T092-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T093  | TABLE  | GENERATED  | T093-TEAE-Terms  | RTF generated - physical layout and statistical QC still required
+T095  | TABLE  | GENERATED  | T095-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T096  | TABLE  | GENERATED  | T096-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T097  | TABLE  | GENERATED  | T097-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T098  | TABLE  | GENERATED  | T098-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T099  | TABLE  | GENERATED  | T099-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T100  | TABLE  | GENERATED  | T100-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T101  | TABLE  | GENERATED  | T101-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T102  | TABLE  | GENERATED  | T102-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T103  | TABLE  | GENERATED  | T103-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T104  | TABLE  | GENERATED  | T104-Event-Overview  | RTF generated - physical layout and statistical QC still required
+T105  | TABLE  | GENERATED  | T105-Event-Overview  | RTF generated - physical layout and statistical QC still required
+L001  | LISTING  | GENERATED  | L001-AE-Details  | All 3 selected records listed - no row cap or sampling
+L002  | LISTING  | GENERATED  | L002-AE-Details  | All 3 selected records listed - no row cap or sampling
+L003  | LISTING  | GENERATED  | L003-AE-Details  | All 32 selected records listed - no row cap or sampling
+L004  | LISTING  | GENERATED  | L004-AE-Details  | All 6 selected records listed - no row cap or sampling
+L005  | LISTING  | GENERATED  | L005-AE-Details  | All 723 selected records listed - no row cap or sampling
+L006  | LISTING  | GENERATED  | L006-AE-Details  | All 473 selected records listed - no row cap or sampling
+L007  | LISTING  | GENERATED  | L007-AE-Details  | All 32 selected records listed - no row cap or sampling
+L008  | LISTING  | GENERATED  | L008-AE-Details  | All 11 selected records listed - no row cap or sampling
+L009  | LISTING  | GENERATED  | L009-AE-Details  | All 630 selected records listed - no row cap or sampling
+L012  | LISTING  | GENERATED  | L012-AE-Details  | All 69 selected records listed - no row cap or sampling
+L013  | LISTING  | GENERATED  | L013-AE-Details  | All 3 selected records listed - no row cap or sampling
+L014  | LISTING  | GENERATED  | L014-AE-Details  | All 41 selected records listed - no row cap or sampling
+L015  | LISTING  | GENERATED  | L015-AE-Details  | All 3 selected records listed - no row cap or sampling
+L010  | LISTING  | GENERATED  | L010-Adjustment-AE  | All 845 selected records listed - no row cap or sampling
+L036  | LISTING  | GENERATED  | L036-Adjustment-Details  | All 1071 selected records listed - no row cap or sampling
+L039  | LISTING  | GENERATED  | L039-Dosing-Intervals  | All 591 selected records listed - no row cap or sampling
+L040  | LISTING  | GENERATED  | L040-Planned-vs-Actual  | All 591 selected records listed - no row cap or sampling
+L041  | LISTING  | GENERATED  | L041-Overall-Exposure  | All 254 selected records listed - no row cap or sampling
+L042  | LISTING  | GENERATED  | L042-Period-Exposure  | All 254 selected records listed - no row cap or sampling
+L029  | LISTING  | GENERATED  | L029-Medication-Details  | All 7510 selected records listed - no row cap or sampling
+L030  | LISTING  | GENERATED  | L030-On-Treatment-Details  | All 1356 selected records listed - no row cap or sampling
+L031  | LISTING  | GENERATED  | L031-Prior-Details  | All 6090 selected records listed - no row cap or sampling
+L032  | LISTING  | GENERATED  | L032-Follow-Up-Details  | All 64 selected records listed - no row cap or sampling
+L048  | LISTING  | GENERATED  | L048-Medical-History  | All 1818 selected records listed - no row cap or sampling
+L049  | LISTING  | GENERATED  | L049-Prespecified-History  | All 254 selected records listed - no row cap or sampling
+L050  | LISTING  | GENERATED  | L050-History-End-Date  | All 311 selected records listed - no row cap or sampling
+L051  | LISTING  | GENERATED  | L051-History-Missing-End  | All 1507 selected records listed - no row cap or sampling
+T004  | TABLE  | GENERATED  | T004-Baseline-Pressure  | RTF generated - physical layout and statistical QC still required
+T034  | TABLE  | GENERATED  | T034-Hemodynamics  | RTF generated - physical layout and statistical QC still required
+T035  | TABLE  | GENERATED  | T035-Anthropometry  | RTF generated - physical layout and statistical QC still required
+T064  | TABLE  | GENERATED  | T064-BP-Visits  | RTF generated - physical layout and statistical QC still required
+T065  | TABLE  | GENERATED  | T065-ECG-Visits  | RTF generated - physical layout and statistical QC still required
+T066  | TABLE  | GENERATED  | T066-Concentrations  | RTF generated - physical layout and statistical QC still required
+T069  | TABLE  | GENERATED  | T069-Laboratory-Shifts  | RTF generated - physical layout and statistical QC still required
+T070  | TABLE  | GENERATED  | T070-Laboratory-Shifts  | RTF generated - physical layout and statistical QC still required
+T071  | TABLE  | GENERATED  | T071-Laboratory-Shifts  | RTF generated - physical layout and statistical QC still required
+T072  | TABLE  | GENERATED  | T072-TEAE-Grades  | RTF generated - physical layout and statistical QC still required
+T073  | TABLE  | GENERATED  | T073-TEAE-Grades  | RTF generated - physical layout and statistical QC still required
+T074  | TABLE  | GENERATED  | T074-TEAE-Grades  | RTF generated - physical layout and statistical QC still required
+T075  | TABLE  | GENERATED  | T075-TEAE-Grades  | RTF generated - physical layout and statistical QC still required
+T106  | TABLE  | GENERATED  | T106-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T107  | TABLE  | GENERATED  | T107-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T108  | TABLE  | GENERATED  | T108-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T109  | TABLE  | GENERATED  | T109-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T110  | TABLE  | GENERATED  | T110-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T111  | TABLE  | GENERATED  | T111-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T112  | TABLE  | GENERATED  | T112-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T115  | TABLE  | GENERATED  | T115-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T116  | TABLE  | GENERATED  | T116-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T117  | TABLE  | GENERATED  | T117-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T118  | TABLE  | GENERATED  | T118-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T123  | TABLE  | GENERATED  | T123-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T124  | TABLE  | GENERATED  | T124-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T125  | TABLE  | GENERATED  | T125-Antibody-Status  | RTF generated - physical layout and statistical QC still required
+T113  | TABLE  | GENERATED  | T113-ADA-Onset  | RTF generated - physical layout and statistical QC still required
+T114  | TABLE  | GENERATED  | T114-ADA-Duration  | RTF generated - physical layout and statistical QC still required
+T119  | TABLE  | GENERATED  | T119-ADA-Titer  | RTF generated - physical layout and statistical QC still required
+T126  | TABLE  | GENERATED  | T126-Titer-Sex  | RTF generated - physical layout and statistical QC still required
+T127  | TABLE  | GENERATED  | T127-Titer-Age  | RTF generated - physical layout and statistical QC still required
+T120  | TABLE  | GENERATED  | T120-PK-Peak  | RTF generated - physical layout and statistical QC still required
+T122  | TABLE  | GENERATED  | T122-PK-Terminal  | RTF generated - physical layout and statistical QC still required
+L017  | LISTING  | GENERATED  | L017-Supine-Vitals  | All 8208 selected records listed - no row cap or sampling
+L018  | LISTING  | GENERATED  | L018-Standing-Vitals  | All 16411 selected records listed - no row cap or sampling
+L025  | LISTING  | GENERATED  | L025-Temperature  | All 2720 selected records listed - no row cap or sampling
+L034  | LISTING  | GENERATED  | L034-Baseline-Body  | All 254 selected records listed - no row cap or sampling
+L055  | LISTING  | GENERATED  | L055-Hemodynamic-Profile  | All 8208 selected records listed - no row cap or sampling
+L056  | LISTING  | GENERATED  | L056-Body-Profile  | All 2734 selected records listed - no row cap or sampling
+L019  | LISTING  | GENERATED  | L019-ECG-Acquisitions  | All 26717 selected records listed - no row cap or sampling
+L020  | LISTING  | GENERATED  | L020-ECG-Averages  | All 19159 selected records listed - no row cap or sampling
+L026  | LISTING  | GENERATED  | L026-Postdose-Results  | All 2856 selected records listed - no row cap or sampling
+L043  | LISTING  | GENERATED  | L043-Binding-Antibody  | All 898 selected records listed - no row cap or sampling
+L044  | LISTING  | GENERATED  | L044-Neutralizing-Antibody  | All 484 selected records listed - no row cap or sampling
+L021  | LISTING  | GENERATED  | L021-Hematology  | All 30609 selected records listed - no row cap or sampling
+L022  | LISTING  | GENERATED  | L022-Abnormal-Hematology  | All 1664 selected records listed - no row cap or sampling
+L023  | LISTING  | GENERATED  | L023-Chemistry  | All 45158 selected records listed - no row cap or sampling
+L024  | LISTING  | GENERATED  | L024-Abnormal-Chemistry  | All 2125 selected records listed - no row cap or sampling
+L046  | LISTING  | GENERATED  | L046-Urinalysis  | All 7282 selected records listed - no row cap or sampling
+L047  | LISTING  | GENERATED  | L047-Liver-Tests  | All 10024 selected records listed - no row cap or sampling
+T121  | TABLE  | GENERATED  | T121-PK-Area  | RTF generated - physical layout and statistical QC still required

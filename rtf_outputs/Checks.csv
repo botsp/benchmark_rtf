@@ -1,0 +1,1277 @@
+Report,Check,Observed,Expected,Status
+STUDY,ADSL subjects,306,306,PASS
+STUDY,Safety subjects,254,254,PASS
+STUDY,Placebo actual N,86,86,PASS
+STUDY,High dose actual N,72,72,PASS
+STUDY,Low dose actual N,96,96,PASS
+STUDY,Treatment denominator mismatches,0,0,PASS
+T001,Age N and mean mismatches,0,0,PASS
+T001,Total nonmissing ages,254,254,PASS
+T001,sex categories not summing to N,0,0,PASS
+T001,race categories not summing to N,0,0,PASS
+T001,ethnic categories not summing to N,0,0,PASS
+T003,Baseline records for four parameters,1016,1016,PASS
+T003,Baseline N or mean mismatches,0,0,PASS
+TEAE,Distinct subjects,217,217,PASS
+TEAE,Events,1122,1122,PASS
+T076,Any TEAE total,217,217,PASS
+T076,SOC/PT pooled subject count mismatches,0,0,PASS
+T094,Any TEAE subjects,217,217,PASS
+T094,Any TEAE events,1122,1122,PASS
+T094,Rows with fewer events than subjects,0,0,PASS
+T094,Group event or subject total mismatches,0,0,PASS
+T094,Columns failing event partitions,0,0,PASS
+L011,Printable records,1191,1191,PASS
+L011,Distinct detail rows in PROC REPORT,1191,1191,PASS
+L011,Printed TEAE flags,1122,1122,PASS
+L011,Unmatched event keys,0,0,PASS
+L033,Printable records,306,306,PASS
+L033,Distinct detail rows in PROC REPORT,306,306,PASS
+L033,Printed safety flags,254,254,PASS
+L033,Assignment mismatches,0,0,PASS
+T002,Population size,254,254,PASS
+T002,Subject or assignment mismatches,0,0,PASS
+T002,Column count,4,4,PASS
+T002,Column denominator mismatches,0,0,PASS
+T002,Detail row count in PROC REPORT,16,16,PASS
+T002,Age count and mean mismatches,0,0,PASS
+T002,sex category count mismatches,0,0,PASS
+T002,sex complete columns,4,4,PASS
+T002,race category count mismatches,0,0,PASS
+T002,race complete columns,4,4,PASS
+T002,ethnic category count mismatches,0,0,PASS
+T002,ethnic complete columns,4,4,PASS
+T005,Population size,52,52,PASS
+T005,Subject or assignment mismatches,0,0,PASS
+T005,Column count,1,1,PASS
+T005,Column denominator mismatches,0,0,PASS
+T005,Detail row count in PROC REPORT,17,17,PASS
+T005,Age count and mean mismatches,0,0,PASS
+T005,sex category count mismatches,0,0,PASS
+T005,sex complete columns,1,1,PASS
+T005,race category count mismatches,0,0,PASS
+T005,race complete columns,1,1,PASS
+T005,ethnic category count mismatches,0,0,PASS
+T005,ethnic complete columns,1,1,PASS
+T006,Population size,306,306,PASS
+T006,Subject or assignment mismatches,0,0,PASS
+T006,Column count,1,1,PASS
+T006,Column denominator mismatches,0,0,PASS
+T006,Detail row count in PROC REPORT,19,19,PASS
+T006,Number of count cells,18,18,PASS
+T006,Row denominator mismatches,0,0,PASS
+T006,Subject count mismatches,0,0,PASS
+T007,Population size,306,306,PASS
+T007,Subject or assignment mismatches,0,0,PASS
+T007,Column count,1,1,PASS
+T007,Column denominator mismatches,0,0,PASS
+T007,Detail row count in PROC REPORT,5,5,PASS
+T007,Number of count cells,5,5,PASS
+T007,Row denominator mismatches,0,0,PASS
+T007,Subject count mismatches,0,0,PASS
+T008,Population size,254,254,PASS
+T008,Subject or assignment mismatches,0,0,PASS
+T008,Column count,4,4,PASS
+T008,Column denominator mismatches,0,0,PASS
+T008,Detail row count in PROC REPORT,4,4,PASS
+T008,Number of count cells,12,12,PASS
+T008,Row denominator mismatches,0,0,PASS
+T008,Subject count mismatches,0,0,PASS
+T009,Population size,254,254,PASS
+T009,Subject or assignment mismatches,0,0,PASS
+T009,Column count,4,4,PASS
+T009,Column denominator mismatches,0,0,PASS
+T009,Detail row count in PROC REPORT,19,19,PASS
+T009,Number of count cells,68,68,PASS
+T009,Row denominator mismatches,0,0,PASS
+T009,Subject count mismatches,0,0,PASS
+T010,Population size,254,254,PASS
+T010,Subject or assignment mismatches,0,0,PASS
+T010,Column count,4,4,PASS
+T010,Column denominator mismatches,0,0,PASS
+T010,Detail row count in PROC REPORT,19,19,PASS
+T010,Number of count cells,68,68,PASS
+T010,Row denominator mismatches,0,0,PASS
+T010,Subject count mismatches,0,0,PASS
+T011,Population size,306,306,PASS
+T011,Subject or assignment mismatches,0,0,PASS
+T011,Column count,5,5,PASS
+T011,Column denominator mismatches,0,0,PASS
+T011,Detail row count in PROC REPORT,3,3,PASS
+T011,Number of count cells,15,15,PASS
+T011,Row denominator mismatches,0,0,PASS
+T011,Subject count mismatches,0,0,PASS
+T012,Population size,254,254,PASS
+T012,Subject or assignment mismatches,0,0,PASS
+T012,Column count,4,4,PASS
+T012,Column denominator mismatches,0,0,PASS
+T012,Detail row count in PROC REPORT,4,4,PASS
+T012,Number of count cells,16,16,PASS
+T012,Row denominator mismatches,0,0,PASS
+T012,Subject count mismatches,0,0,PASS
+T013,Population size,306,306,PASS
+T013,Subject or assignment mismatches,0,0,PASS
+T013,Column count,1,1,PASS
+T013,Column denominator mismatches,0,0,PASS
+T013,Detail row count in PROC REPORT,4,4,PASS
+T013,Number of count cells,4,4,PASS
+T013,Row denominator mismatches,0,0,PASS
+T013,Subject count mismatches,0,0,PASS
+T014,Population size,254,254,PASS
+T014,Subject or assignment mismatches,0,0,PASS
+T014,Column count,4,4,PASS
+T014,Column denominator mismatches,0,0,PASS
+T014,Detail row count in PROC REPORT,6,6,PASS
+T014,Number of count cells,24,24,PASS
+T014,Row denominator mismatches,0,0,PASS
+T014,Subject count mismatches,0,0,PASS
+T015,Population size,254,254,PASS
+T015,Subject or assignment mismatches,0,0,PASS
+T015,Column count,4,4,PASS
+T015,Column denominator mismatches,0,0,PASS
+T015,Detail row count in PROC REPORT,4,4,PASS
+T015,Number of count cells,16,16,PASS
+T015,Row denominator mismatches,0,0,PASS
+T015,Subject count mismatches,0,0,PASS
+T016,Population size,254,254,PASS
+T016,Subject or assignment mismatches,0,0,PASS
+T016,Column count,4,4,PASS
+T016,Column denominator mismatches,0,0,PASS
+T016,Detail row count in PROC REPORT,10,10,PASS
+T016,Number of count cells,40,40,PASS
+T016,Row denominator mismatches,0,0,PASS
+T016,Subject count mismatches,0,0,PASS
+T017,Population size,254,254,PASS
+T017,Subject or assignment mismatches,0,0,PASS
+T017,Column count,4,4,PASS
+T017,Column denominator mismatches,0,0,PASS
+T017,Detail row count in PROC REPORT,3,3,PASS
+T017,Number of count cells,12,12,PASS
+T017,Row denominator mismatches,0,0,PASS
+T017,Subject count mismatches,0,0,PASS
+T019,Population size,306,306,PASS
+T019,Subject or assignment mismatches,0,0,PASS
+T019,Column count,1,1,PASS
+T019,Column denominator mismatches,0,0,PASS
+T019,Detail row count in PROC REPORT,5,5,PASS
+T019,Recorded date counts and site count,1,1,PASS
+L016,Printable records,3,3,PASS
+L016,Distinct detail rows in PROC REPORT,3,3,PASS
+L016,Profile population,3,3,PASS
+L016,Subject keys or displayed values differ,0,0,PASS
+L027,Printable records,52,52,PASS
+L027,Distinct detail rows in PROC REPORT,52,52,PASS
+L027,Profile population,52,52,PASS
+L027,Subject keys or displayed values differ,0,0,PASS
+L028,Printable records,306,306,PASS
+L028,Distinct detail rows in PROC REPORT,306,306,PASS
+L028,Profile population,306,306,PASS
+L028,Subject keys or displayed values differ,0,0,PASS
+L035,Printable records,12,12,PASS
+L035,Distinct detail rows in PROC REPORT,12,12,PASS
+L035,Subject keys or displayed values differ,0,0,PASS
+L037,Printable records,254,254,PASS
+L037,Distinct detail rows in PROC REPORT,254,254,PASS
+L037,Profile population,254,254,PASS
+L037,Subject keys or displayed values differ,0,0,PASS
+L038,Printable records,144,144,PASS
+L038,Distinct detail rows in PROC REPORT,144,144,PASS
+L038,Profile population,144,144,PASS
+L038,Subject keys or displayed values differ,0,0,PASS
+L045,Printable records,306,306,PASS
+L045,Distinct detail rows in PROC REPORT,306,306,PASS
+L045,Profile population,306,306,PASS
+L045,Subject keys or displayed values differ,0,0,PASS
+L052,Printable records,254,254,PASS
+L052,Distinct detail rows in PROC REPORT,254,254,PASS
+L052,Profile population,254,254,PASS
+L052,Subject keys or displayed values differ,0,0,PASS
+L053,Printable records,254,254,PASS
+L053,Distinct detail rows in PROC REPORT,254,254,PASS
+L053,Profile population,254,254,PASS
+L053,Subject keys or displayed values differ,0,0,PASS
+L054,Printable records,52,52,PASS
+L054,Distinct detail rows in PROC REPORT,52,52,PASS
+L054,Profile population,52,52,PASS
+L054,Subject keys or displayed values differ,0,0,PASS
+T018,Selected source records,508,508,PASS
+T018,Source key or treatment mismatches,0,0,PASS
+T018,Available parameter count,2,2,PASS
+T018,Subject / record / pooled count mismatches,0,0,PASS
+T018,Denominator / percentage mismatches,0,0,PASS
+T018,Detail row count in PROC REPORT,6,6,PASS
+T018,Column count,4,4,PASS
+T018,Duplicate printable table keys,0,0,PASS
+T020,Selected source records,1016,1016,PASS
+T020,Source key or treatment mismatches,0,0,PASS
+T020,Available parameter count,4,4,PASS
+T020,N / missing / mean / SD / range mismatches,0,0,PASS
+T020,Population including absent parameters,0,0,PASS
+T020,Detail row count in PROC REPORT,32,32,PASS
+T020,Column count,4,4,PASS
+T020,Duplicate printable table keys,0,0,PASS
+T021,Selected source records,678,678,PASS
+T021,Source key or treatment mismatches,0,0,PASS
+T021,Available parameter count,3,3,PASS
+T021,N / missing / mean / SD / range mismatches,0,0,PASS
+T021,Population including absent parameters,0,0,PASS
+T021,Detail row count in PROC REPORT,24,24,PASS
+T021,Column count,4,4,PASS
+T021,Duplicate printable table keys,0,0,PASS
+T022,Selected source records,1818,1818,PASS
+T022,Source key or treatment mismatches,0,0,PASS
+T022,Subject / record / pooled count mismatches,0,0,PASS
+T022,Denominator / percentage mismatches,0,0,PASS
+T022,Detail row count in PROC REPORT,537,537,PASS
+T022,Column count,4,4,PASS
+T022,Duplicate printable table keys,0,0,PASS
+T023,Selected source records,1818,1818,PASS
+T023,Source key or treatment mismatches,0,0,PASS
+T023,Subject / record / pooled count mismatches,0,0,PASS
+T023,Denominator / percentage mismatches,0,0,PASS
+T023,Detail row count in PROC REPORT,713,713,PASS
+T023,Column count,4,4,PASS
+T023,Duplicate printable table keys,0,0,PASS
+T024,Selected source records,1818,1818,PASS
+T024,Source key or treatment mismatches,0,0,PASS
+T024,Subject / record / pooled count mismatches,0,0,PASS
+T024,Denominator / percentage mismatches,0,0,PASS
+T024,Detail row count in PROC REPORT,585,585,PASS
+T024,Column count,4,4,PASS
+T024,Duplicate printable table keys,0,0,PASS
+T025,Selected source records,1818,1818,PASS
+T025,Source key or treatment mismatches,0,0,PASS
+T025,Subject / record / pooled count mismatches,0,0,PASS
+T025,Denominator / percentage mismatches,0,0,PASS
+T025,Detail row count in PROC REPORT,585,585,PASS
+T025,Column count,4,4,PASS
+T025,Duplicate printable table keys,0,0,PASS
+T026,Selected source records,6090,6090,PASS
+T026,Source key or treatment mismatches,0,0,PASS
+T026,Subject / record / pooled count mismatches,0,0,PASS
+T026,Denominator / percentage mismatches,0,0,PASS
+T026,Detail row count in PROC REPORT,34,34,PASS
+T026,Column count,4,4,PASS
+T026,Duplicate printable table keys,0,0,PASS
+T027,Selected source records,6090,6090,PASS
+T027,Source key or treatment mismatches,0,0,PASS
+T027,Subject / record / pooled count mismatches,0,0,PASS
+T027,Denominator / percentage mismatches,0,0,PASS
+T027,Detail row count in PROC REPORT,45,45,PASS
+T027,Column count,4,4,PASS
+T027,Duplicate printable table keys,0,0,PASS
+T028,Selected source records,1356,1356,PASS
+T028,Source key or treatment mismatches,0,0,PASS
+T028,Subject / record / pooled count mismatches,0,0,PASS
+T028,Denominator / percentage mismatches,0,0,PASS
+T028,Detail row count in PROC REPORT,27,27,PASS
+T028,Column count,4,4,PASS
+T028,Duplicate printable table keys,0,0,PASS
+T029,Selected source records,1356,1356,PASS
+T029,Source key or treatment mismatches,0,0,PASS
+T029,Strict cutoff record mismatches,0,0,PASS
+T029,Subject / record / pooled count mismatches,0,0,PASS
+T029,Denominator / percentage mismatches,0,0,PASS
+T029,Detail row count in PROC REPORT,11,11,PASS
+T029,Column count,4,4,PASS
+T029,Duplicate printable table keys,0,0,PASS
+T030,Selected source records,7510,7510,PASS
+T030,Source key or treatment mismatches,0,0,PASS
+T030,Subject / record / pooled count mismatches,0,0,PASS
+T030,Denominator / percentage mismatches,0,0,PASS
+T030,Detail row count in PROC REPORT,65,65,PASS
+T030,Column count,4,4,PASS
+T030,Duplicate printable table keys,0,0,PASS
+T031,Selected source records,6090,6090,PASS
+T031,Source key or treatment mismatches,0,0,PASS
+T031,Subject / record / pooled count mismatches,0,0,PASS
+T031,Denominator / percentage mismatches,0,0,PASS
+T031,Detail row count in PROC REPORT,47,47,PASS
+T031,Column count,4,4,PASS
+T031,Duplicate printable table keys,0,0,PASS
+T032,Selected source records,64,64,PASS
+T032,Source key or treatment mismatches,0,0,PASS
+T032,Subject / record / pooled count mismatches,0,0,PASS
+T032,Denominator / percentage mismatches,0,0,PASS
+T032,Detail row count in PROC REPORT,12,12,PASS
+T032,Column count,4,4,PASS
+T032,Duplicate printable table keys,0,0,PASS
+T033,Selected source records,1356,1356,PASS
+T033,Source key or treatment mismatches,0,0,PASS
+T033,Subject / record / pooled count mismatches,0,0,PASS
+T033,Denominator / percentage mismatches,0,0,PASS
+T033,Detail row count in PROC REPORT,42,42,PASS
+T033,Column count,4,4,PASS
+T033,Duplicate printable table keys,0,0,PASS
+T036,Selected source records,1122,1122,PASS
+T036,Source key or treatment mismatches,0,0,PASS
+T036,N / missing / mean / SD / range mismatches,0,0,PASS
+T036,Detail row count in PROC REPORT,161,161,PASS
+T036,Column count,4,4,PASS
+T036,Duplicate printable table keys,0,0,PASS
+T037,Selected source records,1122,1122,PASS
+T037,Source key or treatment mismatches,0,0,PASS
+T037,N / missing / mean / SD / range mismatches,0,0,PASS
+T037,Detail row count in PROC REPORT,21,21,PASS
+T037,Column count,4,4,PASS
+T037,Duplicate printable table keys,0,0,PASS
+T038,Selected source records,1122,1122,PASS
+T038,Source key or treatment mismatches,0,0,PASS
+T038,N / missing / mean / SD / range mismatches,0,0,PASS
+T038,Detail row count in PROC REPORT,21,21,PASS
+T038,Column count,4,4,PASS
+T038,Duplicate printable table keys,0,0,PASS
+T039,Selected source records,1122,1122,PASS
+T039,Source key or treatment mismatches,0,0,PASS
+T039,N / missing / mean / SD / range mismatches,0,0,PASS
+T039,Detail row count in PROC REPORT,7,7,PASS
+T039,Column count,4,4,PASS
+T039,Duplicate printable table keys,0,0,PASS
+T040,Selected source records,1122,1122,PASS
+T040,Source key or treatment mismatches,0,0,PASS
+T040,N / missing / mean / SD / range mismatches,0,0,PASS
+T040,Detail row count in PROC REPORT,35,35,PASS
+T040,Column count,4,4,PASS
+T040,Duplicate printable table keys,0,0,PASS
+T041,Selected source records,1122,1122,PASS
+T041,Source key or treatment mismatches,0,0,PASS
+T041,Subject / record / pooled count mismatches,0,0,PASS
+T041,Denominator / percentage mismatches,0,0,PASS
+T041,Detail row count in PROC REPORT,8,8,PASS
+T041,Column count,4,4,PASS
+T041,Duplicate printable table keys,0,0,PASS
+T042,Selected source records,41,41,PASS
+T042,Source key or treatment mismatches,0,0,PASS
+T042,Subject / record / pooled count mismatches,0,0,PASS
+T042,Denominator / percentage mismatches,0,0,PASS
+T042,Detail row count in PROC REPORT,8,8,PASS
+T042,Column count,4,4,PASS
+T042,Duplicate printable table keys,0,0,PASS
+T043,Selected source records,1122,1122,PASS
+T043,Source key or treatment mismatches,0,0,PASS
+T043,Subject / record / pooled count mismatches,0,0,PASS
+T043,Denominator / percentage mismatches,0,0,PASS
+T043,Detail row count in PROC REPORT,184,184,PASS
+T043,Column count,4,4,PASS
+T043,Duplicate printable table keys,0,0,PASS
+T044,Selected source records,1122,1122,PASS
+T044,Source key or treatment mismatches,0,0,PASS
+T044,Subject / record / pooled count mismatches,0,0,PASS
+T044,Denominator / percentage mismatches,0,0,PASS
+T044,Detail row count in PROC REPORT,40,40,PASS
+T044,Column count,4,4,PASS
+T044,Duplicate printable table keys,0,0,PASS
+T045,Selected source records,1122,1122,PASS
+T045,Source key or treatment mismatches,0,0,PASS
+T045,Subject / record / pooled count mismatches,0,0,PASS
+T045,Denominator / percentage mismatches,0,0,PASS
+T045,Detail row count in PROC REPORT,24,24,PASS
+T045,Column count,4,4,PASS
+T045,Duplicate printable table keys,0,0,PASS
+T046,Selected source records,1122,1122,PASS
+T046,Source key or treatment mismatches,0,0,PASS
+T046,Subject / record / pooled count mismatches,0,0,PASS
+T046,Denominator / percentage mismatches,0,0,PASS
+T046,Detail row count in PROC REPORT,6,6,PASS
+T046,Column count,4,4,PASS
+T046,Duplicate printable table keys,0,0,PASS
+T047,Selected source records,1122,1122,PASS
+T047,Source key or treatment mismatches,0,0,PASS
+T047,Subject / record / pooled count mismatches,0,0,PASS
+T047,Denominator / percentage mismatches,0,0,PASS
+T047,Detail row count in PROC REPORT,12,12,PASS
+T047,Column count,4,4,PASS
+T047,Duplicate printable table keys,0,0,PASS
+T048,Selected source records,1122,1122,PASS
+T048,Source key or treatment mismatches,0,0,PASS
+T048,Subject / record / pooled count mismatches,0,0,PASS
+T048,Denominator / percentage mismatches,0,0,PASS
+T048,Detail row count in PROC REPORT,11,11,PASS
+T048,Column count,4,4,PASS
+T048,Duplicate printable table keys,0,0,PASS
+T049,Selected source records,1122,1122,PASS
+T049,Source key or treatment mismatches,0,0,PASS
+T049,Subject / record / pooled count mismatches,0,0,PASS
+T049,Denominator / percentage mismatches,0,0,PASS
+T049,Detail row count in PROC REPORT,21,21,PASS
+T049,Column count,4,4,PASS
+T049,Duplicate printable table keys,0,0,PASS
+T050,Selected source records,1122,1122,PASS
+T050,Source key or treatment mismatches,0,0,PASS
+T050,Subject / record / pooled count mismatches,0,0,PASS
+T050,Denominator / percentage mismatches,0,0,PASS
+T050,Detail row count in PROC REPORT,17,17,PASS
+T050,Column count,4,4,PASS
+T050,Duplicate printable table keys,0,0,PASS
+T051,Selected source records,1122,1122,PASS
+T051,Source key or treatment mismatches,0,0,PASS
+T051,Subject / record / pooled count mismatches,0,0,PASS
+T051,Denominator / percentage mismatches,0,0,PASS
+T051,Detail row count in PROC REPORT,90,90,PASS
+T051,Column count,4,4,PASS
+T051,Duplicate printable table keys,0,0,PASS
+T052,Selected source records,1122,1122,PASS
+T052,Source key or treatment mismatches,0,0,PASS
+T052,Subject / record / pooled count mismatches,0,0,PASS
+T052,Denominator / percentage mismatches,0,0,PASS
+T052,Detail row count in PROC REPORT,6,6,PASS
+T052,Column count,4,4,PASS
+T052,Duplicate printable table keys,0,0,PASS
+T053,Selected source records,1122,1122,PASS
+T053,Source key or treatment mismatches,0,0,PASS
+T053,Subject / record / pooled count mismatches,0,0,PASS
+T053,Denominator / percentage mismatches,0,0,PASS
+T053,Detail row count in PROC REPORT,12,12,PASS
+T053,Column count,4,4,PASS
+T053,Duplicate printable table keys,0,0,PASS
+T054,Selected source records,1122,1122,PASS
+T054,Source key or treatment mismatches,0,0,PASS
+T054,Subject / record / pooled count mismatches,0,0,PASS
+T054,Denominator / percentage mismatches,0,0,PASS
+T054,Detail row count in PROC REPORT,12,12,PASS
+T054,Column count,4,4,PASS
+T054,Duplicate printable table keys,0,0,PASS
+T055,Selected source records,486,486,PASS
+T055,Source key or treatment mismatches,0,0,PASS
+T055,Subject / record / pooled count mismatches,0,0,PASS
+T055,Denominator / percentage mismatches,0,0,PASS
+T055,Detail row count in PROC REPORT,6,6,PASS
+T055,Column count,4,4,PASS
+T055,Duplicate printable table keys,0,0,PASS
+T056,Selected source records,636,636,PASS
+T056,Source key or treatment mismatches,0,0,PASS
+T056,Subject / record / pooled count mismatches,0,0,PASS
+T056,Denominator / percentage mismatches,0,0,PASS
+T056,Detail row count in PROC REPORT,6,6,PASS
+T056,Column count,4,4,PASS
+T056,Duplicate printable table keys,0,0,PASS
+T057,Selected source records,329,329,PASS
+T057,Source key or treatment mismatches,0,0,PASS
+T057,Subject / record / pooled count mismatches,0,0,PASS
+T057,Denominator / percentage mismatches,0,0,PASS
+T057,Detail row count in PROC REPORT,6,6,PASS
+T057,Column count,4,4,PASS
+T057,Duplicate printable table keys,0,0,PASS
+T058,Selected source records,357,357,PASS
+T058,Source key or treatment mismatches,0,0,PASS
+T058,Subject / record / pooled count mismatches,0,0,PASS
+T058,Denominator / percentage mismatches,0,0,PASS
+T058,Detail row count in PROC REPORT,6,6,PASS
+T058,Column count,4,4,PASS
+T058,Duplicate printable table keys,0,0,PASS
+T059,Selected source records,672,672,PASS
+T059,Source key or treatment mismatches,0,0,PASS
+T059,Subject / record / pooled count mismatches,0,0,PASS
+T059,Denominator / percentage mismatches,0,0,PASS
+T059,Detail row count in PROC REPORT,6,6,PASS
+T059,Column count,4,4,PASS
+T059,Duplicate printable table keys,0,0,PASS
+T060,Selected source records,447,447,PASS
+T060,Source key or treatment mismatches,0,0,PASS
+T060,Subject / record / pooled count mismatches,0,0,PASS
+T060,Denominator / percentage mismatches,0,0,PASS
+T060,Detail row count in PROC REPORT,6,6,PASS
+T060,Column count,4,4,PASS
+T060,Duplicate printable table keys,0,0,PASS
+T061,Selected source records,1122,1122,PASS
+T061,Source key or treatment mismatches,0,0,PASS
+T061,Subject / record / pooled count mismatches,0,0,PASS
+T061,Denominator / percentage mismatches,0,0,PASS
+T061,Detail row count in PROC REPORT,4,4,PASS
+T061,Column count,4,4,PASS
+T061,Duplicate printable table keys,0,0,PASS
+T062,Selected source records,1122,1122,PASS
+T062,Source key or treatment mismatches,0,0,PASS
+T062,Calendar subject / tie / severity mismatches,0,0,PASS
+T062,Detail row count in PROC REPORT,20,20,PASS
+T062,Column count,7,7,PASS
+T062,Duplicate printable table keys,0,0,PASS
+T063,Selected source records,1122,1122,PASS
+T063,Source key or treatment mismatches,0,0,PASS
+T063,Calendar subject / tie / severity mismatches,0,0,PASS
+T063,Detail row count in PROC REPORT,20,20,PASS
+T063,Column count,7,7,PASS
+T063,Duplicate printable table keys,0,0,PASS
+T067,Selected source records,1122,1122,PASS
+T067,Source key or treatment mismatches,0,0,PASS
+T067,Calendar subject / tie / severity mismatches,0,0,PASS
+T067,Detail row count in PROC REPORT,20,20,PASS
+T067,Column count,3,3,PASS
+T067,Duplicate printable table keys,0,0,PASS
+T068,Selected source records,1122,1122,PASS
+T068,Source key or treatment mismatches,0,0,PASS
+T068,Calendar subject / tie / severity mismatches,0,0,PASS
+T068,Detail row count in PROC REPORT,20,20,PASS
+T068,Column count,3,3,PASS
+T068,Duplicate printable table keys,0,0,PASS
+T077,Selected source records,1122,1122,PASS
+T077,Source key or treatment mismatches,0,0,PASS
+T077,Strict cutoff record mismatches,0,0,PASS
+T077,Subject / record / pooled count mismatches,0,0,PASS
+T077,Denominator / percentage mismatches,0,0,PASS
+T077,Detail row count in PROC REPORT,75,75,PASS
+T077,Column count,4,4,PASS
+T077,Duplicate printable table keys,0,0,PASS
+T078,Selected source records,41,41,PASS
+T078,Source key or treatment mismatches,0,0,PASS
+T078,Strict cutoff record mismatches,0,0,PASS
+T078,Subject / record / pooled count mismatches,0,0,PASS
+T078,Denominator / percentage mismatches,0,0,PASS
+T078,Detail row count in PROC REPORT,8,8,PASS
+T078,Column count,4,4,PASS
+T078,Duplicate printable table keys,0,0,PASS
+T079,Selected source records,1122,1122,PASS
+T079,Source key or treatment mismatches,0,0,PASS
+T079,Subject / record / pooled count mismatches,0,0,PASS
+T079,Denominator / percentage mismatches,0,0,PASS
+T079,Detail row count in PROC REPORT,312,312,PASS
+T079,Column count,4,4,PASS
+T079,Duplicate printable table keys,0,0,PASS
+T080,Selected source records,32,32,PASS
+T080,Source key or treatment mismatches,0,0,PASS
+T080,Subject / record / pooled count mismatches,0,0,PASS
+T080,Denominator / percentage mismatches,0,0,PASS
+T080,Detail row count in PROC REPORT,30,30,PASS
+T080,Column count,4,4,PASS
+T080,Duplicate printable table keys,0,0,PASS
+T081,Selected source records,6,6,PASS
+T081,Source key or treatment mismatches,0,0,PASS
+T081,Subject / record / pooled count mismatches,0,0,PASS
+T081,Denominator / percentage mismatches,0,0,PASS
+T081,Detail row count in PROC REPORT,9,9,PASS
+T081,Column count,4,4,PASS
+T081,Duplicate printable table keys,0,0,PASS
+T082,Selected source records,329,329,PASS
+T082,Source key or treatment mismatches,0,0,PASS
+T082,Subject / record / pooled count mismatches,0,0,PASS
+T082,Denominator / percentage mismatches,0,0,PASS
+T082,Detail row count in PROC REPORT,113,113,PASS
+T082,Column count,4,4,PASS
+T082,Duplicate printable table keys,0,0,PASS
+T083,Selected source records,357,357,PASS
+T083,Source key or treatment mismatches,0,0,PASS
+T083,Subject / record / pooled count mismatches,0,0,PASS
+T083,Denominator / percentage mismatches,0,0,PASS
+T083,Detail row count in PROC REPORT,54,54,PASS
+T083,Column count,4,4,PASS
+T083,Duplicate printable table keys,0,0,PASS
+T084,Selected source records,156,156,PASS
+T084,Source key or treatment mismatches,0,0,PASS
+T084,Subject / record / pooled count mismatches,0,0,PASS
+T084,Denominator / percentage mismatches,0,0,PASS
+T084,Detail row count in PROC REPORT,84,84,PASS
+T084,Column count,4,4,PASS
+T084,Duplicate printable table keys,0,0,PASS
+T085,Selected source records,280,280,PASS
+T085,Source key or treatment mismatches,0,0,PASS
+T085,Subject / record / pooled count mismatches,0,0,PASS
+T085,Denominator / percentage mismatches,0,0,PASS
+T085,Detail row count in PROC REPORT,153,153,PASS
+T085,Column count,4,4,PASS
+T085,Duplicate printable table keys,0,0,PASS
+T086,Selected source records,2,2,PASS
+T086,Source key or treatment mismatches,0,0,PASS
+T086,Subject / record / pooled count mismatches,0,0,PASS
+T086,Denominator / percentage mismatches,0,0,PASS
+T086,Detail row count in PROC REPORT,3,3,PASS
+T086,Column count,4,4,PASS
+T086,Duplicate printable table keys,0,0,PASS
+T087,Selected source records,26,26,PASS
+T087,Source key or treatment mismatches,0,0,PASS
+T087,Subject / record / pooled count mismatches,0,0,PASS
+T087,Denominator / percentage mismatches,0,0,PASS
+T087,Detail row count in PROC REPORT,24,24,PASS
+T087,Column count,4,4,PASS
+T087,Duplicate printable table keys,0,0,PASS
+T088,Selected source records,672,672,PASS
+T088,Source key or treatment mismatches,0,0,PASS
+T088,Subject / record / pooled count mismatches,0,0,PASS
+T088,Denominator / percentage mismatches,0,0,PASS
+T088,Detail row count in PROC REPORT,206,206,PASS
+T088,Column count,4,4,PASS
+T088,Duplicate printable table keys,0,0,PASS
+T089,Selected source records,447,447,PASS
+T089,Source key or treatment mismatches,0,0,PASS
+T089,Subject / record / pooled count mismatches,0,0,PASS
+T089,Denominator / percentage mismatches,0,0,PASS
+T089,Detail row count in PROC REPORT,188,188,PASS
+T089,Column count,4,4,PASS
+T089,Duplicate printable table keys,0,0,PASS
+T090,Selected source records,3,3,PASS
+T090,Source key or treatment mismatches,0,0,PASS
+T090,Subject / record / pooled count mismatches,0,0,PASS
+T090,Denominator / percentage mismatches,0,0,PASS
+T090,Detail row count in PROC REPORT,4,4,PASS
+T090,Column count,4,4,PASS
+T090,Duplicate printable table keys,0,0,PASS
+T091,Selected source records,41,41,PASS
+T091,Source key or treatment mismatches,0,0,PASS
+T091,Subject / record / pooled count mismatches,0,0,PASS
+T091,Denominator / percentage mismatches,0,0,PASS
+T091,Detail row count in PROC REPORT,40,40,PASS
+T091,Column count,4,4,PASS
+T091,Duplicate printable table keys,0,0,PASS
+T092,Selected source records,630,630,PASS
+T092,Source key or treatment mismatches,0,0,PASS
+T092,Subject / record / pooled count mismatches,0,0,PASS
+T092,Denominator / percentage mismatches,0,0,PASS
+T092,Detail row count in PROC REPORT,184,184,PASS
+T092,Column count,4,4,PASS
+T092,Duplicate printable table keys,0,0,PASS
+T093,Selected source records,492,492,PASS
+T093,Source key or treatment mismatches,0,0,PASS
+T093,Subject / record / pooled count mismatches,0,0,PASS
+T093,Denominator / percentage mismatches,0,0,PASS
+T093,Detail row count in PROC REPORT,160,160,PASS
+T093,Column count,4,4,PASS
+T093,Duplicate printable table keys,0,0,PASS
+T095,Selected source records,1122,1122,PASS
+T095,Source key or treatment mismatches,0,0,PASS
+T095,Subject / record / pooled count mismatches,0,0,PASS
+T095,Denominator / percentage mismatches,0,0,PASS
+T095,Detail row count in PROC REPORT,24,24,PASS
+T095,Column count,4,4,PASS
+T095,Duplicate printable table keys,0,0,PASS
+T096,Selected source records,1122,1122,PASS
+T096,Source key or treatment mismatches,0,0,PASS
+T096,Subject / record / pooled count mismatches,0,0,PASS
+T096,Denominator / percentage mismatches,0,0,PASS
+T096,Detail row count in PROC REPORT,4,4,PASS
+T096,Column count,4,4,PASS
+T096,Duplicate printable table keys,0,0,PASS
+T096,Seriousness criterion columns,16,16,PASS
+T097,Selected source records,1122,1122,PASS
+T097,Source key or treatment mismatches,0,0,PASS
+T097,Subject / record / pooled count mismatches,0,0,PASS
+T097,Denominator / percentage mismatches,0,0,PASS
+T097,Detail row count in PROC REPORT,12,12,PASS
+T097,Column count,4,4,PASS
+T097,Duplicate printable table keys,0,0,PASS
+T098,Selected source records,3,3,PASS
+T098,Source key or treatment mismatches,0,0,PASS
+T098,Subject / record / pooled count mismatches,0,0,PASS
+T098,Denominator / percentage mismatches,0,0,PASS
+T098,Detail row count in PROC REPORT,6,6,PASS
+T098,Column count,4,4,PASS
+T098,Duplicate printable table keys,0,0,PASS
+T099,Selected source records,3,3,PASS
+T099,Source key or treatment mismatches,0,0,PASS
+T099,Subject / record / pooled count mismatches,0,0,PASS
+T099,Denominator / percentage mismatches,0,0,PASS
+T099,Detail row count in PROC REPORT,3,3,PASS
+T099,Column count,4,4,PASS
+T099,Duplicate printable table keys,0,0,PASS
+T100,Selected source records,43,43,PASS
+T100,Source key or treatment mismatches,0,0,PASS
+T100,Subject / record / pooled count mismatches,0,0,PASS
+T100,Denominator / percentage mismatches,0,0,PASS
+T100,Detail row count in PROC REPORT,4,4,PASS
+T100,Column count,4,4,PASS
+T100,Duplicate printable table keys,0,0,PASS
+T101,Selected source records,41,41,PASS
+T101,Source key or treatment mismatches,0,0,PASS
+T101,Subject / record / pooled count mismatches,0,0,PASS
+T101,Denominator / percentage mismatches,0,0,PASS
+T101,Detail row count in PROC REPORT,11,11,PASS
+T101,Column count,4,4,PASS
+T101,Duplicate printable table keys,0,0,PASS
+T102,Selected source records,1122,1122,PASS
+T102,Source key or treatment mismatches,0,0,PASS
+T102,Subject / record / pooled count mismatches,0,0,PASS
+T102,Denominator / percentage mismatches,0,0,PASS
+T102,Detail row count in PROC REPORT,22,22,PASS
+T102,Column count,4,4,PASS
+T102,Duplicate printable table keys,0,0,PASS
+T103,Selected source records,3,3,PASS
+T103,Source key or treatment mismatches,0,0,PASS
+T103,Subject / record / pooled count mismatches,0,0,PASS
+T103,Denominator / percentage mismatches,0,0,PASS
+T103,Detail row count in PROC REPORT,7,7,PASS
+T103,Column count,4,4,PASS
+T103,Duplicate printable table keys,0,0,PASS
+T104,Selected source records,1122,1122,PASS
+T104,Source key or treatment mismatches,0,0,PASS
+T104,Subject / record / pooled count mismatches,0,0,PASS
+T104,Denominator / percentage mismatches,0,0,PASS
+T104,Detail row count in PROC REPORT,10,10,PASS
+T104,Column count,4,4,PASS
+T104,Duplicate printable table keys,0,0,PASS
+T105,Selected source records,1122,1122,PASS
+T105,Source key or treatment mismatches,0,0,PASS
+T105,Subject / record / pooled count mismatches,0,0,PASS
+T105,Denominator / percentage mismatches,0,0,PASS
+T105,Detail row count in PROC REPORT,6,6,PASS
+T105,Column count,4,4,PASS
+T105,Duplicate printable table keys,0,0,PASS
+L001,Selected source records,3,3,PASS
+L001,Source key or treatment mismatches,0,0,PASS
+L001,Printed source key / treatment / term mismatches,0,0,PASS
+L001,Printable records,3,3,PASS
+L001,Distinct detail rows in PROC REPORT,3,3,PASS
+L002,Selected source records,3,3,PASS
+L002,Source key or treatment mismatches,0,0,PASS
+L002,Printed source key / treatment / term mismatches,0,0,PASS
+L002,Printable records,3,3,PASS
+L002,Distinct detail rows in PROC REPORT,3,3,PASS
+L003,Selected source records,32,32,PASS
+L003,Source key or treatment mismatches,0,0,PASS
+L003,Printed source key / treatment / term mismatches,0,0,PASS
+L003,Printable records,32,32,PASS
+L003,Distinct detail rows in PROC REPORT,32,32,PASS
+L004,Selected source records,6,6,PASS
+L004,Source key or treatment mismatches,0,0,PASS
+L004,Printed source key / treatment / term mismatches,0,0,PASS
+L004,Printable records,6,6,PASS
+L004,Distinct detail rows in PROC REPORT,6,6,PASS
+L005,Selected source records,723,723,PASS
+L005,Source key or treatment mismatches,0,0,PASS
+L005,Printed source key / treatment / term mismatches,0,0,PASS
+L005,Printable records,723,723,PASS
+L005,Distinct detail rows in PROC REPORT,723,723,PASS
+L006,Selected source records,473,473,PASS
+L006,Source key or treatment mismatches,0,0,PASS
+L006,Printed source key / treatment / term mismatches,0,0,PASS
+L006,Printable records,473,473,PASS
+L006,Distinct detail rows in PROC REPORT,473,473,PASS
+L007,Selected source records,32,32,PASS
+L007,Source key or treatment mismatches,0,0,PASS
+L007,Printed source key / treatment / term mismatches,0,0,PASS
+L007,Printable records,32,32,PASS
+L007,Distinct detail rows in PROC REPORT,32,32,PASS
+L008,Selected source records,11,11,PASS
+L008,Source key or treatment mismatches,0,0,PASS
+L008,Printed source key / treatment / term mismatches,0,0,PASS
+L008,Printable records,11,11,PASS
+L008,Distinct detail rows in PROC REPORT,11,11,PASS
+L009,Selected source records,630,630,PASS
+L009,Source key or treatment mismatches,0,0,PASS
+L009,Printed source key / treatment / term mismatches,0,0,PASS
+L009,Printable records,630,630,PASS
+L009,Distinct detail rows in PROC REPORT,630,630,PASS
+L012,Selected source records,69,69,PASS
+L012,Source key or treatment mismatches,0,0,PASS
+L012,Printed source key / treatment / term mismatches,0,0,PASS
+L012,Printable records,69,69,PASS
+L012,Distinct detail rows in PROC REPORT,69,69,PASS
+L013,Selected source records,3,3,PASS
+L013,Source key or treatment mismatches,0,0,PASS
+L013,Printed source key / treatment / term mismatches,0,0,PASS
+L013,Printable records,3,3,PASS
+L013,Distinct detail rows in PROC REPORT,3,3,PASS
+L014,Selected source records,41,41,PASS
+L014,Source key or treatment mismatches,0,0,PASS
+L014,Printed source key / treatment / term mismatches,0,0,PASS
+L014,Printable records,41,41,PASS
+L014,Distinct detail rows in PROC REPORT,41,41,PASS
+L015,Selected source records,3,3,PASS
+L015,Source key or treatment mismatches,0,0,PASS
+L015,Printed source key / treatment / term mismatches,0,0,PASS
+L015,Printable records,3,3,PASS
+L015,Distinct detail rows in PROC REPORT,3,3,PASS
+L010,Selected source records,845,845,PASS
+L010,Source key or treatment mismatches,0,0,PASS
+L010,Available parameter count,2,2,PASS
+L010,Printed source key / treatment / term mismatches,0,0,PASS
+L010,Printable records,845,845,PASS
+L010,Distinct detail rows in PROC REPORT,845,845,PASS
+L036,Selected source records,1071,1071,PASS
+L036,Source key or treatment mismatches,0,0,PASS
+L036,Available parameter count,3,3,PASS
+L036,Printed source key / treatment / term mismatches,0,0,PASS
+L036,Printable records,1071,1071,PASS
+L036,Distinct detail rows in PROC REPORT,1071,1071,PASS
+L039,Selected source records,591,591,PASS
+L039,Source key or treatment mismatches,0,0,PASS
+L039,Available parameter count,1,1,PASS
+L039,Printed source key / treatment / term mismatches,0,0,PASS
+L039,Printable records,591,591,PASS
+L039,Distinct detail rows in PROC REPORT,591,591,PASS
+L040,Selected source records,1182,1182,PASS
+L040,Source key or treatment mismatches,0,0,PASS
+L040,Available parameter count,2,2,PASS
+L040,Unmatched interval or paired dose mismatches,0,0,PASS
+L040,Printable records,591,591,PASS
+L040,Distinct detail rows in PROC REPORT,591,591,PASS
+L041,Selected source records,1016,1016,PASS
+L041,Source key or treatment mismatches,0,0,PASS
+L041,Available parameter count,4,4,PASS
+L041,TDOSE missing record / display mismatches,0,0,PASS
+L041,TPDOSE missing record / display mismatches,0,0,PASS
+L041,TDURD missing record / display mismatches,0,0,PASS
+L041,TDOSINT missing record / display mismatches,0,0,PASS
+L041,Printable records,254,254,PASS
+L041,Distinct detail rows in PROC REPORT,254,254,PASS
+L042,Selected source records,678,678,PASS
+L042,Source key or treatment mismatches,0,0,PASS
+L042,Available parameter count,3,3,PASS
+L042,PPDOSE missing record / display mismatches,0,0,PASS
+L042,PDURD missing record / display mismatches,0,0,PASS
+L042,PDOSINT missing record / display mismatches,0,0,PASS
+L042,Printable records,254,254,PASS
+L042,Distinct detail rows in PROC REPORT,254,254,PASS
+L029,Selected source records,7510,7510,PASS
+L029,Source key or treatment mismatches,0,0,PASS
+L029,Printed source key / treatment / term mismatches,0,0,PASS
+L029,Printable records,7510,7510,PASS
+L029,Distinct detail rows in PROC REPORT,7510,7510,PASS
+L030,Selected source records,1356,1356,PASS
+L030,Source key or treatment mismatches,0,0,PASS
+L030,Printed source key / treatment / term mismatches,0,0,PASS
+L030,Printable records,1356,1356,PASS
+L030,Distinct detail rows in PROC REPORT,1356,1356,PASS
+L031,Selected source records,6090,6090,PASS
+L031,Source key or treatment mismatches,0,0,PASS
+L031,Printed source key / treatment / term mismatches,0,0,PASS
+L031,Printable records,6090,6090,PASS
+L031,Distinct detail rows in PROC REPORT,6090,6090,PASS
+L032,Selected source records,64,64,PASS
+L032,Source key or treatment mismatches,0,0,PASS
+L032,Printed source key / treatment / term mismatches,0,0,PASS
+L032,Printable records,64,64,PASS
+L032,Distinct detail rows in PROC REPORT,64,64,PASS
+L048,Selected source records,1818,1818,PASS
+L048,Source key or treatment mismatches,0,0,PASS
+L048,Printed source key / treatment / term mismatches,0,0,PASS
+L048,Printable records,1818,1818,PASS
+L048,Distinct detail rows in PROC REPORT,1818,1818,PASS
+L049,Selected source records,254,254,PASS
+L049,Source key or treatment mismatches,0,0,PASS
+L049,Printed source key / treatment / term mismatches,0,0,PASS
+L049,Printable records,254,254,PASS
+L049,Distinct detail rows in PROC REPORT,254,254,PASS
+L050,Selected source records,311,311,PASS
+L050,Source key or treatment mismatches,0,0,PASS
+L050,Printed source key / treatment / term mismatches,0,0,PASS
+L050,Printable records,311,311,PASS
+L050,Distinct detail rows in PROC REPORT,311,311,PASS
+L051,Selected source records,1507,1507,PASS
+L051,Source key or treatment mismatches,0,0,PASS
+L051,Printed source key / treatment / term mismatches,0,0,PASS
+L051,Printable records,1507,1507,PASS
+L051,Distinct detail rows in PROC REPORT,1507,1507,PASS
+T004,Selected source records,2286,2286,PASS
+T004,Profile record anchor,2286,2286,PASS
+T004,Source key or actual arm mismatches,0,0,PASS
+T004,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T004,Pooled median and quartile mismatches,0,0,PASS
+T004,Numeric cells per series,252,252,PASS
+T004,Incomplete statistic groups,0,0,PASS
+T004,Column count,4,4,PASS
+T004,Detail row count in PROC REPORT,63,63,PASS
+T004,Invalid display cells,0,0,PASS
+T034,Selected source records,18561,18561,PASS
+T034,Source key or actual arm mismatches,0,0,PASS
+T034,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T034,Pooled median and quartile mismatches,0,0,PASS
+T034,Numeric cells per series,6048,6048,PASS
+T034,Incomplete statistic groups,0,0,PASS
+T034,Observed and change columns without a pair,0,0,PASS
+T034,Column count,2,2,PASS
+T034,Detail row count in PROC REPORT,3024,3024,PASS
+T034,Invalid display cells,0,0,PASS
+T035,Selected source records,6162,6162,PASS
+T035,Profile record anchor,6162,6162,PASS
+T035,Source key or actual arm mismatches,0,0,PASS
+T035,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T035,Pooled median and quartile mismatches,0,0,PASS
+T035,Numeric cells per series,2016,2016,PASS
+T035,Incomplete statistic groups,0,0,PASS
+T035,Observed and change columns without a pair,0,0,PASS
+T035,Column count,2,2,PASS
+T035,Detail row count in PROC REPORT,1008,1008,PASS
+T035,Invalid display cells,0,0,PASS
+T064,Selected source records,10805,10805,PASS
+T064,Source key or actual arm mismatches,0,0,PASS
+T064,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T064,Pooled median and quartile mismatches,0,0,PASS
+T064,Numeric cells per series,1680,1680,PASS
+T064,Incomplete statistic groups,0,0,PASS
+T064,Time point labels or slot mismatches,0,0,PASS
+T064,Column count,4,4,PASS
+T064,Detail row count in PROC REPORT,504,504,PASS
+T064,Invalid display cells,0,0,PASS
+T065,Selected source records,16227,16227,PASS
+T065,Source key or actual arm mismatches,0,0,PASS
+T065,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T065,Pooled median and quartile mismatches,0,0,PASS
+T065,Numeric cells per series,2520,2520,PASS
+T065,Incomplete statistic groups,0,0,PASS
+T065,Time point labels or slot mismatches,0,0,PASS
+T065,Column count,4,4,PASS
+T065,Detail row count in PROC REPORT,756,756,PASS
+T065,Invalid display cells,0,0,PASS
+T066,Selected source records,2856,2856,PASS
+T066,Profile record anchor,2856,2856,PASS
+T066,Source key or actual arm mismatches,0,0,PASS
+T066,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T066,Pooled median and quartile mismatches,0,0,PASS
+T066,Numeric cells per series,476,476,PASS
+T066,Incomplete statistic groups,0,0,PASS
+T066,Time point labels or slot mismatches,0,0,PASS
+T066,Column count,4,4,PASS
+T066,Detail row count in PROC REPORT,196,196,PASS
+T066,Invalid display cells,0,0,PASS
+T069,Selected source records,5584,5584,PASS
+T069,Profile record anchor,5584,5584,PASS
+T069,Source key or actual arm mismatches,0,0,PASS
+T069,Original result category frequency mismatches,0,0,PASS
+T069,Stratum denominator and evaluable mismatches,0,0,PASS
+T069,Column count,4,4,PASS
+T069,Detail row count in PROC REPORT,331,331,PASS
+T069,Invalid display cells,0,0,PASS
+T069,Printed count and percent mismatches,0,0,PASS
+T070,Selected source records,4152,4152,PASS
+T070,Profile record anchor,4152,4152,PASS
+T070,Source key or actual arm mismatches,0,0,PASS
+T070,Original result category frequency mismatches,0,0,PASS
+T070,Stratum denominator and evaluable mismatches,0,0,PASS
+T070,Column count,4,4,PASS
+T070,Detail row count in PROC REPORT,316,316,PASS
+T070,Invalid display cells,0,0,PASS
+T070,Printed count and percent mismatches,0,0,PASS
+T071,Selected source records,5619,5619,PASS
+T071,Profile record anchor,5619,5619,PASS
+T071,Source key or actual arm mismatches,0,0,PASS
+T071,Original result category frequency mismatches,0,0,PASS
+T071,Stratum denominator and evaluable mismatches,0,0,PASS
+T071,Column count,4,4,PASS
+T071,Detail row count in PROC REPORT,360,360,PASS
+T071,Invalid display cells,0,0,PASS
+T071,Printed count and percent mismatches,0,0,PASS
+T072,Selected source records,1122,1122,PASS
+T072,Profile record anchor,1122,1122,PASS
+T072,Source key or actual arm mismatches,0,0,PASS
+T072,Independent Any / SOC / PT grade mismatches,0,0,PASS
+T072,Safety denominators by stratum,0,0,PASS
+T072,Column count,4,4,PASS
+T072,Detail row count in PROC REPORT,1270,1270,PASS
+T072,Invalid display cells,0,0,PASS
+T072,Printed count and percent mismatches,0,0,PASS
+T073,Selected source records,1122,1122,PASS
+T073,Profile record anchor,1122,1122,PASS
+T073,Source key or actual arm mismatches,0,0,PASS
+T073,Independent Any / SOC / PT grade mismatches,0,0,PASS
+T073,Safety denominators by stratum,0,0,PASS
+T073,Column count,4,4,PASS
+T073,Detail row count in PROC REPORT,1730,1730,PASS
+T073,Invalid display cells,0,0,PASS
+T073,Printed count and percent mismatches,0,0,PASS
+T074,Selected source records,686,686,PASS
+T074,Source key or actual arm mismatches,0,0,PASS
+T074,Independent Any / SOC / PT grade mismatches,0,0,PASS
+T074,Safety denominators by stratum,0,0,PASS
+T074,Column count,4,4,PASS
+T074,Detail row count in PROC REPORT,660,660,PASS
+T074,Invalid display cells,0,0,PASS
+T074,Printed count and percent mismatches,0,0,PASS
+T075,Selected source records,1122,1122,PASS
+T075,Profile record anchor,1122,1122,PASS
+T075,Source key or actual arm mismatches,0,0,PASS
+T075,Independent Any / SOC / PT grade mismatches,0,0,PASS
+T075,Safety denominators by stratum,0,0,PASS
+T075,Column count,4,4,PASS
+T075,Detail row count in PROC REPORT,1540,1540,PASS
+T075,Invalid display cells,0,0,PASS
+T075,Printed count and percent mismatches,0,0,PASS
+T106,Selected source records,254,254,PASS
+T106,Source key or actual arm mismatches,0,0,PASS
+T106,Original result category frequency mismatches,0,0,PASS
+T106,Stratum denominator and evaluable mismatches,0,0,PASS
+T106,Evaluable subject visits,252,252,PASS
+T106,Column count,4,4,PASS
+T106,Detail row count in PROC REPORT,5,5,PASS
+T106,Invalid display cells,0,0,PASS
+T106,Printed count and percent mismatches,0,0,PASS
+T107,Selected source records,254,254,PASS
+T107,Source key or actual arm mismatches,0,0,PASS
+T107,Original result category frequency mismatches,0,0,PASS
+T107,Stratum denominator and evaluable mismatches,0,0,PASS
+T107,Column count,4,4,PASS
+T107,Detail row count in PROC REPORT,4,4,PASS
+T107,Invalid display cells,0,0,PASS
+T107,Printed count and percent mismatches,0,0,PASS
+T108,Selected source records,145,145,PASS
+T108,Profile record anchor,145,145,PASS
+T108,Source key or actual arm mismatches,0,0,PASS
+T108,Original result category frequency mismatches,0,0,PASS
+T108,Stratum denominator and evaluable mismatches,0,0,PASS
+T108,Column count,4,4,PASS
+T108,Detail row count in PROC REPORT,4,4,PASS
+T108,Invalid display cells,0,0,PASS
+T108,Printed count and percent mismatches,0,0,PASS
+T109,Selected source records,508,508,PASS
+T109,Source key or actual arm mismatches,0,0,PASS
+T109,Original result category frequency mismatches,0,0,PASS
+T109,Stratum denominator and evaluable mismatches,0,0,PASS
+T109,Column count,4,4,PASS
+T109,Detail row count in PROC REPORT,6,6,PASS
+T109,Invalid display cells,0,0,PASS
+T109,Printed count and percent mismatches,0,0,PASS
+T110,Selected source records,508,508,PASS
+T110,Source key or actual arm mismatches,0,0,PASS
+T110,Original result category frequency mismatches,0,0,PASS
+T110,Stratum denominator and evaluable mismatches,0,0,PASS
+T110,Column count,4,4,PASS
+T110,Detail row count in PROC REPORT,6,6,PASS
+T110,Invalid display cells,0,0,PASS
+T110,Printed count and percent mismatches,0,0,PASS
+T111,Selected source records,508,508,PASS
+T111,Source key or actual arm mismatches,0,0,PASS
+T111,Original result category frequency mismatches,0,0,PASS
+T111,Stratum denominator and evaluable mismatches,0,0,PASS
+T111,Column count,4,4,PASS
+T111,Detail row count in PROC REPORT,6,6,PASS
+T111,Invalid display cells,0,0,PASS
+T111,Printed count and percent mismatches,0,0,PASS
+T112,Selected source records,508,508,PASS
+T112,Source key or actual arm mismatches,0,0,PASS
+T112,Original result category frequency mismatches,0,0,PASS
+T112,Stratum denominator and evaluable mismatches,0,0,PASS
+T112,Column count,4,4,PASS
+T112,Detail row count in PROC REPORT,6,6,PASS
+T112,Invalid display cells,0,0,PASS
+T112,Printed count and percent mismatches,0,0,PASS
+T115,Selected source records,449,449,PASS
+T115,Source key or actual arm mismatches,0,0,PASS
+T115,Original result category frequency mismatches,0,0,PASS
+T115,Stratum denominator and evaluable mismatches,0,0,PASS
+T115,Column count,4,4,PASS
+T115,Detail row count in PROC REPORT,17,17,PASS
+T115,Invalid display cells,0,0,PASS
+T115,Printed count and percent mismatches,0,0,PASS
+T116,Selected source records,197,197,PASS
+T116,Source key or actual arm mismatches,0,0,PASS
+T116,Original result category frequency mismatches,0,0,PASS
+T116,Stratum denominator and evaluable mismatches,0,0,PASS
+T116,Evaluable subject visits,196,196,PASS
+T116,Column count,4,4,PASS
+T116,Detail row count in PROC REPORT,17,17,PASS
+T116,Invalid display cells,0,0,PASS
+T116,Printed count and percent mismatches,0,0,PASS
+T117,Selected source records,197,197,PASS
+T117,Source key or actual arm mismatches,0,0,PASS
+T117,Original result category frequency mismatches,0,0,PASS
+T117,Stratum denominator and evaluable mismatches,0,0,PASS
+T117,Evaluable subject visits,196,196,PASS
+T117,Column count,4,4,PASS
+T117,Detail row count in PROC REPORT,21,21,PASS
+T117,Invalid display cells,0,0,PASS
+T117,Printed count and percent mismatches,0,0,PASS
+T118,Selected source records,691,691,PASS
+T118,Profile record anchor,691,691,PASS
+T118,Source key or actual arm mismatches,0,0,PASS
+T118,Original result category frequency mismatches,0,0,PASS
+T118,Stratum denominator and evaluable mismatches,0,0,PASS
+T118,Column count,4,4,PASS
+T118,Detail row count in PROC REPORT,20,20,PASS
+T118,Invalid display cells,0,0,PASS
+T118,Printed count and percent mismatches,0,0,PASS
+T123,Selected source records,254,254,PASS
+T123,Source key or actual arm mismatches,0,0,PASS
+T123,Original result category frequency mismatches,0,0,PASS
+T123,Stratum denominator and evaluable mismatches,0,0,PASS
+T123,Column count,4,4,PASS
+T123,Detail row count in PROC REPORT,8,8,PASS
+T123,Invalid display cells,0,0,PASS
+T123,Printed count and percent mismatches,0,0,PASS
+T124,Selected source records,254,254,PASS
+T124,Source key or actual arm mismatches,0,0,PASS
+T124,Original result category frequency mismatches,0,0,PASS
+T124,Stratum denominator and evaluable mismatches,0,0,PASS
+T124,Column count,4,4,PASS
+T124,Detail row count in PROC REPORT,8,8,PASS
+T124,Invalid display cells,0,0,PASS
+T124,Printed count and percent mismatches,0,0,PASS
+T125,Selected source records,449,449,PASS
+T125,Source key or actual arm mismatches,0,0,PASS
+T125,Original result category frequency mismatches,0,0,PASS
+T125,Stratum denominator and evaluable mismatches,0,0,PASS
+T125,Column count,4,4,PASS
+T125,Detail row count in PROC REPORT,30,30,PASS
+T125,Invalid display cells,0,0,PASS
+T125,Printed count and percent mismatches,0,0,PASS
+T113,Selected source records,254,254,PASS
+T113,Source key or actual arm mismatches,0,0,PASS
+T113,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T113,Known overall values,49,49,PASS
+T113,Pooled median and quartile mismatches,0,0,PASS
+T113,Numeric cells per series,28,28,PASS
+T113,Incomplete statistic groups,0,0,PASS
+T113,Column count,4,4,PASS
+T113,Detail row count in PROC REPORT,7,7,PASS
+T113,Invalid display cells,0,0,PASS
+T114,Selected source records,254,254,PASS
+T114,Source key or actual arm mismatches,0,0,PASS
+T114,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T114,Known overall values,49,49,PASS
+T114,Pooled median and quartile mismatches,0,0,PASS
+T114,Numeric cells per series,28,28,PASS
+T114,Incomplete statistic groups,0,0,PASS
+T114,Column count,4,4,PASS
+T114,Detail row count in PROC REPORT,7,7,PASS
+T114,Invalid display cells,0,0,PASS
+T119,Selected source records,449,449,PASS
+T119,Source key or actual arm mismatches,0,0,PASS
+T119,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T119,Known overall values,242,242,PASS
+T119,Pooled median and quartile mismatches,0,0,PASS
+T119,Numeric cells per series,168,168,PASS
+T119,Incomplete statistic groups,0,0,PASS
+T119,Column count,4,4,PASS
+T119,Detail row count in PROC REPORT,42,42,PASS
+T119,Invalid display cells,0,0,PASS
+T126,Selected source records,449,449,PASS
+T126,Source key or actual arm mismatches,0,0,PASS
+T126,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T126,Known overall values,242,242,PASS
+T126,Pooled median and quartile mismatches,0,0,PASS
+T126,Numeric cells per series,308,308,PASS
+T126,Incomplete statistic groups,0,0,PASS
+T126,Column count,4,4,PASS
+T126,Detail row count in PROC REPORT,77,77,PASS
+T126,Invalid display cells,0,0,PASS
+T127,Selected source records,449,449,PASS
+T127,Source key or actual arm mismatches,0,0,PASS
+T127,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T127,Known overall values,242,242,PASS
+T127,Pooled median and quartile mismatches,0,0,PASS
+T127,Numeric cells per series,336,336,PASS
+T127,Incomplete statistic groups,0,0,PASS
+T127,Column count,4,4,PASS
+T127,Detail row count in PROC REPORT,84,84,PASS
+T127,Invalid display cells,0,0,PASS
+T120,Selected source records,336,336,PASS
+T120,Profile record anchor,336,336,PASS
+T120,Source key or actual arm mismatches,0,0,PASS
+T120,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T120,Pooled median and quartile mismatches,0,0,PASS
+T120,Numeric cells per series,56,56,PASS
+T120,Incomplete statistic groups,0,0,PASS
+T120,Column count,4,4,PASS
+T120,Detail row count in PROC REPORT,14,14,PASS
+T120,Invalid display cells,0,0,PASS
+T122,Selected source records,504,504,PASS
+T122,Profile record anchor,504,504,PASS
+T122,Source key or actual arm mismatches,0,0,PASS
+T122,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T122,Pooled median and quartile mismatches,0,0,PASS
+T122,Numeric cells per series,84,84,PASS
+T122,Incomplete statistic groups,0,0,PASS
+T122,Column count,4,4,PASS
+T122,Detail row count in PROC REPORT,21,21,PASS
+T122,Invalid display cells,0,0,PASS
+L017,Selected source records,8208,8208,PASS
+L017,Source key or actual arm mismatches,0,0,PASS
+L017,Listing key / treatment / content mismatches,0,0,PASS
+L017,Printable records,8208,8208,PASS
+L017,Distinct detail rows in PROC REPORT,8208,8208,PASS
+L018,Selected source records,16411,16411,PASS
+L018,Source key or actual arm mismatches,0,0,PASS
+L018,Listing key / treatment / content mismatches,0,0,PASS
+L018,Printable records,16411,16411,PASS
+L018,Distinct detail rows in PROC REPORT,16411,16411,PASS
+L025,Selected source records,2720,2720,PASS
+L025,Profile record anchor,2720,2720,PASS
+L025,Source key or actual arm mismatches,0,0,PASS
+L025,Listing key / treatment / content mismatches,0,0,PASS
+L025,Printable records,2720,2720,PASS
+L025,Distinct detail rows in PROC REPORT,2720,2720,PASS
+L034,Selected source records,1016,1016,PASS
+L034,Profile record anchor,1016,1016,PASS
+L034,Source key or actual arm mismatches,0,0,PASS
+L034,Unpivoted value / subject / key mismatches,0,0,PASS
+L034,Baseline subjects,254,254,PASS
+L034,Printable records,254,254,PASS
+L034,Distinct detail rows in PROC REPORT,254,254,PASS
+L055,Selected source records,32824,32824,PASS
+L055,Profile record anchor,32824,32824,PASS
+L055,Source key or actual arm mismatches,0,0,PASS
+L055,Unpivoted value / subject / key mismatches,0,0,PASS
+L055,Rows with inconsistent date / visit / time point,0,0,PASS
+L055,Printable records,8208,8208,PASS
+L055,Distinct detail rows in PROC REPORT,8208,8208,PASS
+L056,Selected source records,8870,8870,PASS
+L056,Profile record anchor,8870,8870,PASS
+L056,Source key or actual arm mismatches,0,0,PASS
+L056,Unpivoted value / subject / key mismatches,0,0,PASS
+L056,Rows with inconsistent date / visit / time point,0,0,PASS
+L056,Printable records,2734,2734,PASS
+L056,Distinct detail rows in PROC REPORT,2734,2734,PASS
+L019,Selected source records,26717,26717,PASS
+L019,Profile record anchor,26717,26717,PASS
+L019,Source key or actual arm mismatches,0,0,PASS
+L019,Listing key / treatment / content mismatches,0,0,PASS
+L019,Printable records,26717,26717,PASS
+L019,Distinct detail rows in PROC REPORT,26717,26717,PASS
+L020,Selected source records,19159,19159,PASS
+L020,Profile record anchor,19159,19159,PASS
+L020,Source key or actual arm mismatches,0,0,PASS
+L020,Listing key / treatment / content mismatches,0,0,PASS
+L020,Printable records,19159,19159,PASS
+L020,Distinct detail rows in PROC REPORT,19159,19159,PASS
+L026,Selected source records,2856,2856,PASS
+L026,Profile record anchor,2856,2856,PASS
+L026,Source key or actual arm mismatches,0,0,PASS
+L026,Listing key / treatment / content mismatches,0,0,PASS
+L026,Printable records,2856,2856,PASS
+L026,Distinct detail rows in PROC REPORT,2856,2856,PASS
+L043,Selected source records,898,898,PASS
+L043,Profile record anchor,898,898,PASS
+L043,Source key or actual arm mismatches,0,0,PASS
+L043,Listing key / treatment / content mismatches,0,0,PASS
+L043,Printable records,898,898,PASS
+L043,Distinct detail rows in PROC REPORT,898,898,PASS
+L044,Selected source records,484,484,PASS
+L044,Profile record anchor,484,484,PASS
+L044,Source key or actual arm mismatches,0,0,PASS
+L044,Listing key / treatment / content mismatches,0,0,PASS
+L044,Printable records,484,484,PASS
+L044,Distinct detail rows in PROC REPORT,484,484,PASS
+L021,Selected source records,30609,30609,PASS
+L021,Profile record anchor,30609,30609,PASS
+L021,Source key or actual arm mismatches,0,0,PASS
+L021,Listing key / treatment / content mismatches,0,0,PASS
+L021,Printable records,30609,30609,PASS
+L021,Distinct detail rows in PROC REPORT,30609,30609,PASS
+L022,Selected source records,1664,1664,PASS
+L022,Source key or actual arm mismatches,0,0,PASS
+L022,Listing key / treatment / content mismatches,0,0,PASS
+L022,Printable records,1664,1664,PASS
+L022,Distinct detail rows in PROC REPORT,1664,1664,PASS
+L023,Selected source records,45158,45158,PASS
+L023,Profile record anchor,45158,45158,PASS
+L023,Source key or actual arm mismatches,0,0,PASS
+L023,Listing key / treatment / content mismatches,0,0,PASS
+L023,Printable records,45158,45158,PASS
+L023,Distinct detail rows in PROC REPORT,45158,45158,PASS
+L024,Selected source records,2125,2125,PASS
+L024,Source key or actual arm mismatches,0,0,PASS
+L024,Listing key / treatment / content mismatches,0,0,PASS
+L024,Printable records,2125,2125,PASS
+L024,Distinct detail rows in PROC REPORT,2125,2125,PASS
+L046,Selected source records,7282,7282,PASS
+L046,Profile record anchor,7282,7282,PASS
+L046,Source key or actual arm mismatches,0,0,PASS
+L046,Listing key / treatment / content mismatches,0,0,PASS
+L046,Printable records,7282,7282,PASS
+L046,Distinct detail rows in PROC REPORT,7282,7282,PASS
+L047,Selected source records,10024,10024,PASS
+L047,Source key or actual arm mismatches,0,0,PASS
+L047,Listing key / treatment / content mismatches,0,0,PASS
+L047,Printable records,10024,10024,PASS
+L047,Distinct detail rows in PROC REPORT,10024,10024,PASS
+T121,Selected source records,1512,1512,PASS
+T121,Profile record anchor,1512,1512,PASS
+T121,Source key or actual arm mismatches,0,0,PASS
+T121,Unexpected source multiplicity or divergent values,0,0,PASS
+T121,Distinct subject-parameter values,504,504,PASS
+T121,Subjects contributing all three parameters,168,168,PASS
+T121,Deduplicated key / arm / unit / value mismatches,0,0,PASS
+T121,Subject counts by actual treatment and total,12,12,PASS
+T121,Per-arm N / missing / mean / SD / range mismatches,0,0,PASS
+T121,Pooled median and quartile mismatches,0,0,PASS
+T121,Numeric cells per series,84,84,PASS
+T121,Incomplete statistic groups,0,0,PASS
+T121,Column count,4,4,PASS
+T121,Detail row count in PROC REPORT,21,21,PASS
+T121,Invalid display cells,0,0,PASS
