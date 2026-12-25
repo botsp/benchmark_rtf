@@ -1,5 +1,7 @@
 
-Assume that use SAS Studio Academic as the production environment.
+The following instructions describe how to generate the reports in SAS Studio Academic.
+
+Assume that using SAS Studio Academic as the production environment.(If you are using SAS EG or SAS Studio on Linux or Windows, please configure the setup for your preferred environment. Note that %xpt2sas may behave differently across environments, so be aware of potential execution issues.）
 
 ## Quick start
 
