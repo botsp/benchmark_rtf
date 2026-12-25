@@ -7,9 +7,9 @@
 /* Existing absolute directories on the SAS host, without quotes or trailing separators. */
 %let CodeDir   = %sysget(HOME)/benchmark_rtf;
 %let AdamDir   = %sysget(HOME)/benchmark_rtf/adam;
-%let OutputDir = %sysget(HOME)/results;
+%let OutputDir = %sysget(HOME)/benchmark_rtf/rtf_outputs;
 
-%let Only = T001 T076 T121 L033;
+%let Only = ALL;
 
 %macro launch_dummy183;
     %global D183Sep;
